@@ -1,0 +1,19 @@
+###
+GET http://localhost:8080/api/users
+
+###
+GET http://localhost:8080/api/users/69890408953a0fc3a891e102
+
+###
+GET http://localhost:8080/api/users/find?userName=svacca
+
+###
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+    "userName": "svacca",
+    "password": "123456",
+    "email": "mail@mail.com",
+    "roles": ["ADMIN", "USER"] 
+}
